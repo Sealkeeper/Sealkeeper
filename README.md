@@ -16,6 +16,7 @@ All 4 standalone applications run live in the browser with **real-time CoinGecko
 | **SolCheck** | Consumer Apps | Web2 FDA-style **Token Nutrition Label** (`A–F` grade), `$50–$10K` exit cash-out slippage simulator, 1-click wallet health checkup & PNG card export | [Live App](https://sealkeeper.github.io/solcheck-solana-label/) · [Repo](https://github.com/Sealkeeper/solcheck-solana-label) |
 | **RugClock Atlas** | Analytics, Data & Media | Live data journalism comparing `/new_pools` vs `/trending_pools`: Liquidity Survival Multiple (~110×–127×), Wash-Trading scatter, Lorenz/Gini curve & 1200×675 infographic PNG export | [Live App](https://sealkeeper.github.io/rugclock-solana-atlas/) · [Repo](https://github.com/Sealkeeper/rugclock-solana-atlas) |
 | **GeckoSentinel** | AI Agents | Autonomous 30s **Observe → Verify → Decide → Act → Audit** Solana watchtower with `$10K` paper vault, auto SL/TP, grounded Q&A receipts & 24/7 headless webhook daemon | [Live App](https://sealkeeper.github.io/geckosentinel-solana-agent/) · [Repo](https://github.com/Sealkeeper/geckosentinel-solana-agent) |
+| **SentinelRail** | Gno.land (GnoVM v1.8.1) | Policy-enforced on-chain `ugnot` AI-agent treasury vaults: 6-axis guardrails, two-tier Owner Co-Sign queue, zero-dust multi-recipient splits & 1-click kill switch (12/12 GnoVM CI) | [Live Cockpit](https://sealkeeper.github.io/sentinelrail-gno/) · [Repo](https://github.com/Sealkeeper/sentinelrail-gno) |
 
 ---
 
